@@ -1,7 +1,7 @@
 # pybioclip Docker Container
 A docker container for pybioclip is hosted at [ghcr.io](https://github.com/Imageomics/pybioclip/pkgs/container/pybioclip).
 This container has CPU support for Mac, Windows, and Linux. GPU(CUDA) support is only for Windows and Linux.
-In order to access your images the docker container requires you to [mount a volume](https://docs.docker.com/engine/storage/volumes). To avoid redownloading various bioclip files mounting a volume to hold a `.cache` directory to is recommended. By default the working/HOME directories for this container are both set to `/home/bcuser`.
+In order to access your images the docker container requires you to [mount a volume](https://docs.docker.com/engine/storage/volumes). To avoid redownloading various bioclip files mounting a volume to hold a `.cache` directory to is recommended. By default the working and home directories for this container are both set to `/home/bcuser`.
 
 All examples below require an image file named [Ursus-arctos.jpeg](https://huggingface.co/spaces/imageomics/bioclip-demo/resolve/main/examples/Ursus-arctos.jpeg) in the current directory.
 
