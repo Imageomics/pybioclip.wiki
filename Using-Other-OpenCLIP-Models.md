@@ -1,6 +1,6 @@
 By default pybioclip uses the bioclip model at [hf-hub:imageomics/bioclip](https://huggingface.co/imageomics/bioclip).
 
-Other OpenCLIP models can be used but only when predicting from a list of custom classes.
+Other OpenCLIP models can be used but only when predicting with a list of custom classes.
 
 The `bioclip` command line tool provides `--model` and `--pretrained` arguments to specify an alternate model to use.
 
