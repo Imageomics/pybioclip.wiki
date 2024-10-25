@@ -2,7 +2,7 @@ By default pybioclip uses the bioclip model at [hf-hub:imageomics/bioclip](https
 
 Other OpenCLIP models can be used but only when predicting with a list of custom classes.
 
-The `bioclip` command line tool provides `--model` and `--pretrained` arguments to specify an alternate model to use.
+The `bioclip` command line tool provides `--model` and `--pretrained` arguments to specify an alternate model to use (for both `predict` and `embed`).
 
 See [open_clip model loading documentation](https://github.com/mlfoundations/open_clip?tab=readme-ov-file#loading-models) for more details about values that can be used for the `--model` and `--pretrained` arguments.
 
@@ -47,7 +47,7 @@ bioclip predict --cls duck,fish,bear --model ViT-B-16 --pretrained laion2b_s34b_
 
 
 ### Using Custom Models with Python Code
-```
+```python
 from bioclip import CustomLabelsClassifier
 
 classifier = CustomLabelsClassifier(
