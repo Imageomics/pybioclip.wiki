@@ -1,1 +1,1 @@
-Documentation is has moved to [imageomics.github.io/pybioclip](https://imageomics.github.io/pybioclip/).
+Documentation has moved to [imageomics.github.io/pybioclip](https://imageomics.github.io/pybioclip/).
